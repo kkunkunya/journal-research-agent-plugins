@@ -1,0 +1,10 @@
+{
+  "name": "journal-research-en",
+  "version": "0.2.0",
+  "description": "English journal research toolkit for P0 journal targeting: OpenAlex/Crossref/dblp/B!SON/arXiv/Google Scholar exploration, LetPub profile, authority verification, predatory-risk screening, and decision matrix for SCI / engineering / CS / physics / business / social-science journals.",
+  "author": {
+    "name": "Kunkun"
+  },
+  "skills": "./skills/"
+}
+

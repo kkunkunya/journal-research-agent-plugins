@@ -1,0 +1,10 @@
+{
+  "name": "journal-research-cn",
+  "version": "0.1.0",
+  "description": "Chinese journal research toolkit for P0 journal targeting: domestic journal reputation, catalog/rank labels, Chinese-author submission feedback, and validation without relying on VIP/CNKI anti-bot paths.",
+  "author": {
+    "name": "Kunkun"
+  },
+  "skills": "./skills/"
+}
+

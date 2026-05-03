@@ -1,0 +1,15 @@
+{
+  "plugins": [
+    {
+      "name": "journal-research-cn",
+      "description": "Chinese journal research toolkit for P0 journal targeting: domestic catalog/rank labels, submission feedback, and official identity checks.",
+      "source": "./plugins/journal-research-cn"
+    },
+    {
+      "name": "journal-research-en",
+      "description": "English journal research toolkit for P0 journal targeting: OpenAlex/Crossref/dblp/B!SON/arXiv/Scholar exploration plus LetPub, authority, and risk checks.",
+      "source": "./plugins/journal-research-en"
+    }
+  ]
+}
+
