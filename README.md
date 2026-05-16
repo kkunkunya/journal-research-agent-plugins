@@ -1,5 +1,10 @@
 # Journal Research Agent Plugins
 
+## Portfolio positioning
+
+This is a portfolio-facing Agent/Plugin project for journal targeting, source verification, and research workflow decisions. It is part of my reusable academic-agent toolkit for Claude Code and Codex.
+
+
 Two agent plugins for choosing target journals before a paper is written.
 
 ![Journal research plugin cover](assets/journal-research-plugins-cover.png)
